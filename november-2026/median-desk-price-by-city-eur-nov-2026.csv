@@ -1,0 +1,8 @@
+city,median_desk_eur_month,buildings_priced,as_of,source
+Valencia,220,9,2026-11-24,https://coworkingview.com/en/tools/price-index
+Barcelona,232,33,2026-11-24,https://coworkingview.com/en/tools/price-index
+Málaga,250,10,2026-11-24,https://coworkingview.com/en/tools/price-index
+Madrid,284,32,2026-11-24,https://coworkingview.com/en/tools/price-index
+Berlin,300,88,2026-11-24,https://coworkingview.com/en/tools/price-index
+Hamburg,449,17,2026-11-24,https://coworkingview.com/en/tools/price-index
+Munich,499,12,2026-11-24,https://coworkingview.com/en/tools/price-index

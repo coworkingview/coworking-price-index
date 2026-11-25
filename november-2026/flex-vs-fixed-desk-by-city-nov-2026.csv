@@ -1,0 +1,6 @@
+city,slug,currency,median_hot_desk_eur_month,median_fixed_desk_eur_month,city_index_url,as_of
+Barcelona,barcelona,EUR,199,299,https://coworkingview.com/en/tools/price-index/barcelona,2026-11-23
+Berlin,berlin,EUR,209,310,https://coworkingview.com/en/tools/price-index/berlin,2026-11-23
+Madrid,madrid,EUR,163,215,https://coworkingview.com/en/tools/price-index/madrid,2026-11-23
+Málaga,malaga,EUR,175,220,https://coworkingview.com/en/tools/price-index/malaga,2026-11-23
+Munich,munich,EUR,399,499,https://coworkingview.com/en/tools/price-index/munich,2026-11-23

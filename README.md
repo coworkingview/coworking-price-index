@@ -20,6 +20,13 @@ taken from the prices the operators themselves publish. Maintained by
 [CoworkingView](https://coworkingview.com/en/tools/price-index), an
 independent platform to compare coworking spaces and flexible offices.
 
+## November 2026 Snapshot
+
+The vetted November 2026 tables (23–24 November 2026) are in [`november-2026/`](november-2026/):
+
+- **7-city desk medians (EUR/month):** Valencia €220 (9 buildings) · [Barcelona](https://coworkingview.com/es/tools/price-index/barcelona) €232 (33) · [Málaga](https://coworkingview.com/en/tools/price-index/malaga) €250 (10) · [Madrid](https://coworkingview.com/es/tools/price-index/madrid) €284 (32) · [Berlin](https://coworkingview.com/de/tools/price-index/berlin) €300 (88) · [Hamburg](https://coworkingview.com/de/tools/price-index/hamburg) €449 (17) · [Munich](https://coworkingview.com/de/tools/price-index/munich) €499 (12).
+- **District breakdowns:** [Berlin](november-2026/berlin-coworking-districts-nov-2026.csv), [Hamburg](november-2026/hamburg-coworking-bezirke-nov-2026.csv), [Munich](november-2026/muenchen-coworking-bezirke-nov-2026.csv), [Madrid](november-2026/madrid-coworking-distritos-nov-2026.csv), and [Barcelona](november-2026/barcelona-coworking-distritos-nov-2026.csv).
+
 ## Files
 
 | File | One row per | Main columns |
