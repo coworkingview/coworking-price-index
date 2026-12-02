@@ -15,7 +15,7 @@ size_categories:
 
 # Coworking Price Index
 
-Monthly prices of coworking desks and private offices in European cities,
+Monthly hot-desk prices for coworking spaces in European cities,
 taken from the prices the operators themselves publish. Maintained by
 [CoworkingView](https://coworkingview.com/en/tools/price-index), an
 independent platform to compare coworking spaces and flexible offices.
@@ -31,17 +31,15 @@ The vetted November 2026 tables (23–24 November 2026) are in [`november-2026/`
 
 | File | One row per | Main columns |
 |---|---|---|
-| `price-index-cities.csv` | city | `median_per_desk_month`, `p25`, `p75`, `price_points`, `buildings_priced`, `source_url` |
-| `price-index-by-type.csv` | city × workspace type | `workspace_type` (`fix_desk`, `flex_desk`, `private_office`), `median_per_month`, `p25`, `p75` |
-| `price-index.json` | — | the same figures with the API's own field names and notes |
-| `berlin/berlin-office-price-index-2026-10.csv` | Berlin × workspace type × metric | median, avg, min, max, p10–p90, `sample_size`, `property_count` (v1.1, see `berlin/README.md`) |
+| `price-index-cities.csv` | city | `median_per_desk_month`, `buildings_priced`, `source_url`. The October columns (`p25`, `p75`, `min`, `max`, `price_points`, `buildings_listed`, `entry_median`) stay in the header and are empty. |
+| `price-index.json` | — | the same November 2026 medians with the previous field names; statistics the November snapshot does not publish are `null` |
 | `berlin/berlin-entry-price-distribution-2026-10.csv` | — | placeholder: individual entry prices are not published |
 
-`berlin/` is the detailed Berlin snapshot (October 2026, v1.1) with its own
-methodology, changelog and DOI: see [`berlin/README.md`](berlin/README.md).
+`price-index-by-type.csv` and `berlin/berlin-office-price-index-2026-10.csv` were removed. The rows that remained after the prohibited October series were dropped contradicted the vetted November 2026 hot-desk medians. The published figures are in [`november-2026/`](november-2026/).
 
-Prices are per desk per month in the city's currency (EUR, GBP). A private
-office price is normalised per desk.
+`berlin/` keeps only the entry-price placeholder. The current Berlin median is in [`november-2026/`](november-2026/); see also [`berlin/README.md`](berlin/README.md).
+
+Prices in the root tables are the vetted hot-desk median per desk per month, in EUR.
 
 ## Method
 
@@ -69,11 +67,14 @@ Attribution — credit "CoworkingView" with a link:
 > Source: CoworkingView — Coworking Price Index,
 > https://coworkingview.com/en/tools/price-index. CC BY 4.0.
 
-Cite the Berlin snapshot as:
+Cite this snapshot as:
 
-> CoworkingView (2026). Berlin Coworking & Flexible Office Price Index,
-> October 2026 (v1.1). https://coworkingview.com/de/tools/price-index/berlin.
-> DOI: 10.5281/zenodo.23441028. CC BY 4.0.
+> CoworkingView (2026). Coworking Price Index, November 2026.
+> https://coworkingview.com/en/tools/price-index.
+> Tables: november-2026/. CC BY 4.0.
+
+The October 2026 Berlin per-type file is no longer published here.
+Its Zenodo concept DOI was 10.5281/zenodo.23441028.
 
 The live figures are on the website, and also served by
 `https://coworkingview.com/api/price-index` (JSON) and the MCP server
